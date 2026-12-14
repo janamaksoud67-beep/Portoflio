@@ -1505,7 +1505,7 @@
                         <i class="fab fa-whatsapp"></i> Contact via WhatsApp
                     </a>
                 </div>
-                <img src="images/BOARD.jpeg" alt="About Image" class="about-image" onerror="this.remove()"> <!-- PICK -->
+                <img src="images/BOARD.jpeg" alt="About Image" class="about-image" onerror="this.style.display='none'"> <!-- PICK -->
             </div>
         </div>
     </section>
@@ -1672,7 +1672,8 @@
             ],
             about: {
                 text: "I am Mohammad Hallak, a Web Designer and UI/UX Specialist from Lebanon, with over 5 years of experience in transforming ideas into tangible digital solutions. My passion lies at the intersection of technology and user-centered design, where I help businesses create exceptional digital experiences.",
-                cv: "cv.pdf"
+                cv: "cv.pdf",
+                image: "images/BOARD.jpeg"
             },
             services: [
                 {
@@ -1849,6 +1850,8 @@
         function loadAbout() {
             document.getElementById('about-text').textContent = siteData.about.text;
             document.getElementById('cv-download').href = siteData.about.cv;
+            const aboutImg = document.querySelector('.about-image');
+            if (aboutImg && siteData.about.image) { aboutImg.style.display = ''; aboutImg.src = siteData.about.image; }
         }
 
         // Load services
@@ -2291,7 +2294,7 @@ function rerender() {
   try {
     const snap = await getDocs(collection(db, 'site'));
     let any = false;
-    snap.forEach(d => { if (SECTIONS.includes(d.id) && d.data().v !== undefined) { siteData[d.id] = d.data().v; any = true; } });
+    snap.forEach(d => { if (SECTIONS.includes(d.id) && d.data().v !== undefined) { const v = d.data().v; siteData[d.id] = Array.isArray(v) ? v : Object.assign({}, siteData[d.id], v); any = true; } });
     if (any) { await ready(); rerender(); }
   } catch (e) { console.warn('Could not load content from Firestore:', e); }
 })();
@@ -2300,7 +2303,7 @@ function rerender() {
 const F = (k, l, t = 'text') => ({ k, l, t });
 const D = {
   hero: { t: 'Hero', f: [F('title', 'Title'), F('subtitle', 'Subtitle', 'area'), F('ctaText', 'Button text'), F('ctaLink', 'Button link'), F('image', 'Profile image', 'img')] },
-  about: { t: 'About', f: [F('text', 'About text', 'area'), F('cv', 'CV link (PDF URL)')] },
+  about: { t: 'About', f: [F('text', 'About text', 'area'), F('image', 'About image', 'img'), F('cv', 'CV link (PDF URL)')] },
   stats: { t: 'Stats', label: 'title', mk: () => ({ number: '', title: '', icon: 'fas fa-star' }), f: [F('number', 'Number (e.g. 20+)'), F('title', 'Title'), F('icon', 'Icon class (Font Awesome)')] },
   services: { t: 'Services', label: 'title', mk: () => ({ id: Date.now(), title: '', description: '', icon: 'fas fa-star' }), f: [F('title', 'Title'), F('description', 'Description', 'area'), F('icon', 'Icon class (Font Awesome)')] },
   projects: { t: 'Projects', label: 'title', mk: () => ({ id: Date.now(), title: '', description: '', image: '', tags: [], link: '#', github: '#' }), f: [F('title', 'Title'), F('description', 'Description', 'area'), F('image', 'Project image', 'img'), F('tags', 'Tags (comma separated)', 'tags'), F('link', 'Project link'), F('github', 'Source code link')] },
