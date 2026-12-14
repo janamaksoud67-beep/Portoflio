@@ -5,6 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Mohammad Hallak - Web Designer & UI/UX Specialist</title>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <style>
         :root {
             --primary-color: #1a365d;      /* Dark Blue */
@@ -1301,6 +1303,88 @@
                 padding: 20px 15px;
             }
         }
+
+        /* ===== Modern Dark Theme (violet + cyan) ===== */
+        :root {
+            --primary-color: #f1f5ff;
+            --secondary-color: #8b7bff;
+            --accent-color: #22d3ee;
+            --dark-color: #dbe2f5;
+            --light-color: #0b1020;
+            --gray-color: #9aa5c4;
+            --gradient: linear-gradient(135deg, #8b7bff 0%, #22d3ee 100%);
+            --card-shadow: 0 10px 40px rgba(0, 0, 0, 0.45);
+            --hover-shadow: 0 20px 50px rgba(139, 123, 255, 0.25);
+            --bg: #0b1020;
+            --surface: rgba(255, 255, 255, 0.04);
+            --surface-2: #121936;
+            --line: rgba(255, 255, 255, 0.09);
+        }
+        * { font-family: 'Plus Jakarta Sans', 'Inter', 'Segoe UI', Tahoma, sans-serif; }
+        body { background: var(--bg); color: var(--dark-color); }
+        ::selection { background: #8b7bff; color: #fff; }
+
+        .navbar, .navbar.scrolled { background: rgba(11, 16, 32, 0.72); box-shadow: 0 1px 0 var(--line); }
+        .nav-link { color: var(--dark-color); }
+        .bar { background-color: var(--dark-color); }
+        .nav-menu.active { background-color: #0f1530; }
+
+        .hero-section {
+            background:
+                radial-gradient(600px 400px at 15% 20%, rgba(139, 123, 255, 0.35), transparent 60%),
+                radial-gradient(600px 400px at 85% 80%, rgba(34, 211, 238, 0.25), transparent 60%),
+                #0b1020;
+        }
+        .hero-section::before { opacity: 0.35; }
+        .hero-image { border-color: rgba(139, 123, 255, 0.6); box-shadow: 0 0 60px rgba(139, 123, 255, 0.35); }
+        .hero-image-container::after { border-color: rgba(34, 211, 238, 0.6); }
+        .hero-title {
+            background: linear-gradient(135deg, #ffffff 30%, #b9b0ff 70%, #22d3ee);
+            -webkit-background-clip: text; background-clip: text; color: transparent; letter-spacing: -0.5px;
+        }
+        .hero-subtitle { color: #b6c0dd; }
+
+        .btn-primary { background: var(--gradient); color: #0b1020; font-weight: 700; box-shadow: 0 8px 30px rgba(139, 123, 255, 0.4); }
+        .btn-primary:hover { box-shadow: 0 12px 40px rgba(34, 211, 238, 0.45); }
+
+        .section-title { color: #fff; }
+        .section-title::after { background: var(--gradient); }
+        .section-subtitle { color: var(--gray-color); }
+
+        .stats-section, .about-section, .services-section, .projects-section, .skills-section, .contact-section { background-color: var(--bg); }
+        .about-section, .projects-section, .contact-section { background-color: #0e1430; }
+
+        .stat-item, .about-info, .service-card, .project-card, .skill-category, .contact-info, .contact-form {
+            background: var(--surface); border: 1px solid var(--line);
+            backdrop-filter: blur(12px); box-shadow: var(--card-shadow); border-radius: 18px;
+        }
+        .service-card:hover, .project-card:hover, .skill-category:hover, .stat-item:hover {
+            border-color: rgba(139, 123, 255, 0.55); box-shadow: var(--hover-shadow);
+        }
+        .stat-number, .service-title, .project-title, .skill-category-title, .contact-title { color: #fff; }
+        .stat-title, .about-text, .service-description, .project-description, .info-label { color: var(--gray-color); }
+        .info-item, .skill-category-title { border-bottom-color: var(--line); }
+        .service-icon { background: rgba(139, 123, 255, 0.15); color: var(--accent-color); }
+        .stat-icon, .skill-category-title i { color: var(--accent-color); }
+
+        .project-tag { background-color: rgba(139, 123, 255, 0.15); color: #c9c2ff; }
+        .project-tag:hover { background: var(--gradient); color: #0b1020; }
+        .skill-bar { background-color: rgba(255, 255, 255, 0.08); }
+        .skill-progress { background: var(--gradient); }
+
+        .contact-detail:hover { background-color: rgba(139, 123, 255, 0.12); }
+        .form-label { color: var(--dark-color); }
+        .form-control { background-color: rgba(255, 255, 255, 0.05); border: 1px solid var(--line); color: #fff; }
+        .form-control:focus { border-color: #8b7bff; box-shadow: 0 0 0 4px rgba(139, 123, 255, 0.2); }
+        .form-control::placeholder { color: #6f7a9c; }
+        .option-btn { background: rgba(255, 255, 255, 0.05); border: 1px solid var(--line); color: var(--dark-color); }
+        .option-btn.active { background: var(--gradient); color: #0b1020; }
+        .toggle-btn { background: var(--gradient); color: #0b1020; }
+
+        .footer { background: #070b18; border-top: 1px solid var(--line); }
+        .footer-link::after { background-color: var(--accent-color); }
+        .back-to-top { background: var(--gradient); color: #0b1020; }
+        .floating-element { background: rgba(139, 123, 255, 0.12); }
     </style>
 </head>
 <body>
@@ -2107,5 +2191,239 @@
             });
         }
     </script>
+<style id="admin-css">
+#admin-fab{position:fixed;left:16px;bottom:16px;z-index:1100;width:46px;height:46px;border-radius:50%;border:1px solid rgba(255,255,255,.15);background:rgba(18,25,54,.85);color:#c9c2ff;font-size:1rem;cursor:pointer;backdrop-filter:blur(8px);opacity:.5;transition:.2s}
+#admin-fab:hover,#admin-fab.on{opacity:1;background:linear-gradient(135deg,#8b7bff,#22d3ee);color:#0b1020}
+.adm-ov{position:fixed;inset:0;z-index:2000;background:rgba(5,8,20,.82);display:none;align-items:center;justify-content:center;padding:14px}
+.adm-ov.open{display:flex}
+.adm-box{background:#121936;color:#dbe2f5;border:1px solid rgba(255,255,255,.1);border-radius:18px;width:100%;max-width:420px;padding:24px;max-height:100%;overflow:auto}
+.adm-box h3{color:#fff;margin-bottom:14px}
+.adm-box input,.adm-box textarea{width:100%;padding:11px 13px;border-radius:10px;border:1px solid rgba(255,255,255,.12);background:rgba(255,255,255,.05);color:#fff;font-size:.95rem;margin-top:4px}
+.adm-box input:focus,.adm-box textarea:focus{outline:none;border-color:#8b7bff;box-shadow:0 0 0 3px rgba(139,123,255,.25)}
+.adm-f{display:block;margin-bottom:12px;font-size:.85rem;color:#9aa5c4}
+.adm-btn{border:0;border-radius:10px;padding:11px 18px;font-weight:700;cursor:pointer;background:linear-gradient(135deg,#8b7bff,#22d3ee);color:#0b1020;font-size:.95rem}
+.adm-sec{background:rgba(255,255,255,.08);color:#dbe2f5}
+.adm-btn:disabled{opacity:.5}
+.adm-msg{min-height:20px;margin:10px 0;font-size:.85rem;color:#fca5a5}
+.adm-msg.ok{color:#6ee7b7}
+#adm-editor .adm-box{max-width:780px;height:100%;display:flex;flex-direction:column;padding:0}
+.adm-top{display:flex;gap:8px;align-items:center;justify-content:space-between;padding:14px 16px;border-bottom:1px solid rgba(255,255,255,.1);flex-wrap:wrap}
+.adm-tabs{display:flex;gap:6px;overflow-x:auto;padding:10px 16px;border-bottom:1px solid rgba(255,255,255,.1)}
+.adm-tab{white-space:nowrap;border:1px solid rgba(255,255,255,.12);background:transparent;color:#dbe2f5;border-radius:20px;padding:7px 14px;cursor:pointer}
+.adm-tab.on{background:linear-gradient(135deg,#8b7bff,#22d3ee);color:#0b1020;font-weight:700;border-color:transparent}
+.adm-body{flex:1;overflow:auto;padding:16px}
+.adm-card{border:1px solid rgba(255,255,255,.1);border-radius:14px;padding:14px;margin-bottom:14px;background:rgba(255,255,255,.03)}
+.adm-ch{display:flex;gap:6px;align-items:center;margin-bottom:10px}
+.adm-ch b{flex:1;color:#fff;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.adm-ib{border:1px solid rgba(255,255,255,.15);background:transparent;color:#dbe2f5;border-radius:8px;width:34px;height:34px;cursor:pointer}
+.adm-ib:disabled{opacity:.3}
+.adm-prev{display:block;max-width:160px;max-height:110px;border-radius:10px;margin:8px 0;object-fit:cover}
+.adm-h{color:#fff;margin:18px 0 10px}
+</style>
+<div class="adm-ov" id="adm-login"><div class="adm-box">
+  <h3><i class="fas fa-lock"></i> Admin login</h3>
+  <label class="adm-f">Email<input type="email" id="adm-email" autocomplete="username"></label>
+  <label class="adm-f">Password<input type="password" id="adm-pass" autocomplete="current-password"></label>
+  <div class="adm-msg" id="adm-login-msg"></div>
+  <div style="display:flex;gap:8px"><button class="adm-btn" id="adm-login-go">Login</button><button class="adm-btn adm-sec" id="adm-login-x">Cancel</button></div>
+</div></div>
+<div class="adm-ov" id="adm-editor"><div class="adm-box">
+  <div class="adm-top"><b style="color:#fff">Edit site</b>
+    <div style="display:flex;gap:8px"><button class="adm-btn" id="adm-save">Save</button><button class="adm-btn adm-sec" id="adm-logout">Logout</button><button class="adm-btn adm-sec" id="adm-close">✕</button></div></div>
+  <div class="adm-msg" id="adm-msg" style="padding:0 16px"></div>
+  <div class="adm-tabs" id="adm-tabs"></div>
+  <div class="adm-body" id="adm-body"></div>
+</div></div>
+<button id="admin-fab" title="Admin"><i class="fas fa-lock"></i></button>
+
+<script type="module">
+import { initializeApp } from "https://www.gstatic.com/firebasejs/10.14.1/firebase-app.js";
+import { getAnalytics, isSupported } from "https://www.gstatic.com/firebasejs/10.14.1/firebase-analytics.js";
+import { getAuth, signInWithEmailAndPassword, signOut, onAuthStateChanged } from "https://www.gstatic.com/firebasejs/10.14.1/firebase-auth.js";
+import { getFirestore, collection, getDocs, doc, writeBatch } from "https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore.js";
+
+const ADMIN_EMAIL = 'mhammadhallak085@gmail.com';
+const app = initializeApp({
+  apiKey: "AIzaSyDL0wRME4KhpeekYLKtMuZQzqhUAKY5vWE",
+  authDomain: "mohammad-hallak.firebaseapp.com",
+  projectId: "mohammad-hallak",
+  storageBucket: "mohammad-hallak.firebasestorage.app",
+  messagingSenderId: "523323347384",
+  appId: "1:523323347384:web:5c12fdc34dde03dae1bf4d",
+  measurementId: "G-6YR5R12JDD"
+});
+isSupported().then(ok => { if (ok) getAnalytics(app); }).catch(() => {});
+const auth = getAuth(app), db = getFirestore(app);
+const $ = id => document.getElementById(id);
+const el = (t, c, x) => { const e = document.createElement(t); if (c) e.className = c; if (x != null) e.textContent = x; return e; };
+const SECTIONS = ['hero', 'about', 'stats', 'services', 'projects', 'skills', 'contact'];
+const ready = () => document.readyState === 'loading' ? new Promise(r => document.addEventListener('DOMContentLoaded', r)) : Promise.resolve();
+
+function rerender() {
+  loadHeroSection(); loadStats(); loadAbout(); loadServices(); loadProjects(); loadSkills(); loadContactInfo();
+  addScrollAnimations(); optimizeImages();
+}
+
+/* ---------- Load content from Firestore (public read) ---------- */
+(async () => {
+  try {
+    const snap = await getDocs(collection(db, 'site'));
+    let any = false;
+    snap.forEach(d => { if (SECTIONS.includes(d.id) && d.data().v !== undefined) { siteData[d.id] = d.data().v; any = true; } });
+    if (any) { await ready(); rerender(); }
+  } catch (e) { console.warn('Could not load content from Firestore:', e); }
+})();
+
+/* ---------- Editor schema ---------- */
+const F = (k, l, t = 'text') => ({ k, l, t });
+const D = {
+  hero: { t: 'Hero', f: [F('title', 'Title'), F('subtitle', 'Subtitle', 'area'), F('ctaText', 'Button text'), F('ctaLink', 'Button link'), F('image', 'Profile image', 'img')] },
+  about: { t: 'About', f: [F('text', 'About text', 'area'), F('cv', 'CV link (PDF URL)')] },
+  stats: { t: 'Stats', label: 'title', mk: () => ({ number: '', title: '', icon: 'fas fa-star' }), f: [F('number', 'Number (e.g. 20+)'), F('title', 'Title'), F('icon', 'Icon class (Font Awesome)')] },
+  services: { t: 'Services', label: 'title', mk: () => ({ id: Date.now(), title: '', description: '', icon: 'fas fa-star' }), f: [F('title', 'Title'), F('description', 'Description', 'area'), F('icon', 'Icon class (Font Awesome)')] },
+  projects: { t: 'Projects', label: 'title', mk: () => ({ id: Date.now(), title: '', description: '', image: '', tags: [], link: '#', github: '#' }), f: [F('title', 'Title'), F('description', 'Description', 'area'), F('image', 'Project image', 'img'), F('tags', 'Tags (comma separated)', 'tags'), F('link', 'Project link'), F('github', 'Source code link')] },
+  skills: { t: 'Skills', label: 'category', mk: () => ({ category: '', icon: 'fas fa-code', items: [] }), f: [F('category', 'Category name'), F('icon', 'Icon class (Font Awesome)'), F('items', 'Skills — one per line as Name:level (e.g. React:85)', 'levels')] },
+  contact: { t: 'Contact', f: [F('email', 'Email'), F('phone', 'Phone'), F('location', 'Location'), F('whatsapp', 'WhatsApp link')] },
+  social: { label: 'name', mk: () => ({ name: '', url: '#', icon: 'fab fa-link' }), f: [F('name', 'Name'), F('url', 'URL'), F('icon', 'Icon class (Font Awesome)')] }
+};
+
+function compress(file, max = 900, q = 0.75) {
+  return new Promise((res, rej) => {
+    const r = new FileReader();
+    r.onload = () => {
+      const im = new Image();
+      im.onload = () => {
+        const s = Math.min(1, max / Math.max(im.width, im.height));
+        const c = document.createElement('canvas'); c.width = Math.round(im.width * s); c.height = Math.round(im.height * s);
+        const x = c.getContext('2d'); x.fillStyle = '#fff'; x.fillRect(0, 0, c.width, c.height); x.drawImage(im, 0, 0, c.width, c.height);
+        res(c.toDataURL('image/jpeg', q));
+      };
+      im.onerror = rej; im.src = r.result;
+    };
+    r.onerror = rej; r.readAsDataURL(file);
+  });
+}
+
+function fieldEl(obj, f) {
+  const w = el('label', 'adm-f'); w.append(el('span', '', f.l));
+  const multi = f.t === 'area' || f.t === 'levels';
+  const inp = el(multi ? 'textarea' : 'input'); if (multi) inp.rows = f.t === 'levels' ? 5 : 4;
+  const read = () => f.t === 'tags' ? (obj[f.k] || []).join(', ')
+    : f.t === 'levels' ? (obj[f.k] || []).map(i => i.name + ':' + i.level).join('\n') : (obj[f.k] ?? '');
+  let prev = null;
+  const isData = () => f.t === 'img' && String(obj[f.k] || '').startsWith('data:');
+  inp.value = isData() ? '' : read();
+  if (f.t === 'img') inp.placeholder = isData() ? '(uploaded image) — paste a URL to replace it' : 'Image URL';
+  inp.addEventListener('input', () => {
+    const v = inp.value;
+    if (f.t === 'tags') obj[f.k] = v.split(',').map(s => s.trim()).filter(Boolean);
+    else if (f.t === 'levels') obj[f.k] = v.split('\n').map(l => l.trim()).filter(Boolean).map(l => {
+      const i = l.lastIndexOf(':'); const n = i > 0 ? l.slice(0, i).trim() : l; const lv = i > 0 ? parseInt(l.slice(i + 1), 10) : 80;
+      return { name: n, level: Math.max(0, Math.min(100, isNaN(lv) ? 80 : lv)) };
+    });
+    else obj[f.k] = v;
+    if (prev) prev.src = obj[f.k] || '';
+  });
+  w.append(inp);
+  if (f.t === 'img') {
+    prev = el('img', 'adm-prev'); prev.src = obj[f.k] || ''; w.append(prev);
+    const file = el('input'); file.type = 'file'; file.accept = 'image/*';
+    file.addEventListener('change', async () => {
+      if (!file.files[0]) return;
+      try { const d = await compress(file.files[0]); obj[f.k] = d; prev.src = d; inp.value = ''; inp.placeholder = '(uploaded image) — paste a URL to replace it'; }
+      catch (e) { msg('Could not read that image', false); }
+    });
+    w.append(file);
+  }
+  return w;
+}
+
+function listEl(arr, def) {
+  const box = el('div');
+  const draw = () => {
+    box.innerHTML = '';
+    arr.forEach((it, i) => {
+      const c = el('div', 'adm-card'), h = el('div', 'adm-ch');
+      h.append(el('b', '', `#${i + 1} ${it[def.label] || ''}`));
+      const bt = (t, fn, dis) => { const b = el('button', 'adm-ib', t); b.type = 'button'; b.disabled = !!dis; b.onclick = fn; return b; };
+      h.append(
+        bt('↑', () => { [arr[i - 1], arr[i]] = [arr[i], arr[i - 1]]; draw(); }, i === 0),
+        bt('↓', () => { [arr[i + 1], arr[i]] = [arr[i], arr[i + 1]]; draw(); }, i === arr.length - 1),
+        bt('🗑', () => { if (confirm('Delete this item?')) { arr.splice(i, 1); draw(); } })
+      );
+      c.append(h); def.f.forEach(f => c.append(fieldEl(it, f))); box.append(c);
+    });
+    const add = el('button', 'adm-btn adm-sec', '+ Add new'); add.type = 'button';
+    add.onclick = () => { arr.push(def.mk()); draw(); }; box.append(add);
+  };
+  draw(); return box;
+}
+
+/* ---------- Editor shell ---------- */
+let draft = null, tab = 'hero';
+function msg(t, ok) { const m = $('adm-msg'); m.textContent = t; m.className = 'adm-msg' + (ok ? ' ok' : ''); }
+function renderTab() {
+  const body = $('adm-body'); body.innerHTML = '';
+  [...$('adm-tabs').children].forEach(b => b.classList.toggle('on', b.dataset.k === tab));
+  const d = D[tab];
+  if (['hero', 'about', 'contact'].includes(tab)) {
+    d.f.forEach(f => body.append(fieldEl(draft[tab], f)));
+    if (tab === 'contact') {
+      body.append(el('h4', 'adm-h', 'Social links'));
+      draft.contact.socialLinks = draft.contact.socialLinks || [];
+      body.append(listEl(draft.contact.socialLinks, D.social));
+    }
+  } else body.append(listEl(draft[tab], d));
+}
+function openEditor() {
+  draft = JSON.parse(JSON.stringify(siteData)); msg('');
+  const t = $('adm-tabs'); t.innerHTML = '';
+  SECTIONS.forEach(k => { const b = el('button', 'adm-tab', D[k].t); b.dataset.k = k; b.onclick = () => { tab = k; renderTab(); }; t.append(b); });
+  renderTab(); $('adm-editor').classList.add('open');
+}
+async function save() {
+  const btn = $('adm-save'); btn.disabled = true; msg('Saving…', true);
+  try {
+    const batch = writeBatch(db);
+    for (const s of SECTIONS) {
+      if (JSON.stringify(draft[s]).length > 900000) throw new Error(`"${D[s].t}" is too large (images). Use fewer/smaller images or image URLs.`);
+      batch.set(doc(db, 'site', s), { v: draft[s] });
+    }
+    await batch.commit();
+    SECTIONS.forEach(s => { siteData[s] = JSON.parse(JSON.stringify(draft[s])); });
+    rerender(); msg('Saved ✓ — the site is updated for everyone.', true);
+  } catch (e) {
+    msg(e.code === 'permission-denied' ? 'Permission denied — check the Firestore rules and that you are logged in as admin.' : (e.message || 'Save failed'), false);
+  }
+  btn.disabled = false;
+}
+
+/* ---------- Auth ---------- */
+const isAdmin = u => u && u.email && u.email.toLowerCase() === ADMIN_EMAIL;
+const fab = $('admin-fab');
+fab.onclick = () => { if (isAdmin(auth.currentUser)) openEditor(); else { $('adm-login-msg').textContent = ''; $('adm-login').classList.add('open'); $('adm-email').focus(); } };
+$('adm-login-x').onclick = () => $('adm-login').classList.remove('open');
+$('adm-close').onclick = () => $('adm-editor').classList.remove('open');
+$('adm-save').onclick = save;
+$('adm-logout').onclick = async () => { await signOut(auth); $('adm-editor').classList.remove('open'); };
+async function login() {
+  const m = $('adm-login-msg'), b = $('adm-login-go'); m.textContent = ''; b.disabled = true;
+  try {
+    const cred = await signInWithEmailAndPassword(auth, $('adm-email').value.trim(), $('adm-pass').value);
+    if (!isAdmin(cred.user)) { await signOut(auth); m.textContent = 'This account is not allowed to edit the site.'; }
+    else { $('adm-login').classList.remove('open'); $('adm-pass').value = ''; openEditor(); }
+  } catch (e) { m.textContent = 'Wrong email or password.'; }
+  b.disabled = false;
+}
+$('adm-login-go').onclick = login;
+$('adm-pass').addEventListener('keydown', e => { if (e.key === 'Enter') login(); });
+onAuthStateChanged(auth, u => {
+  const on = isAdmin(u);
+  fab.classList.toggle('on', on);
+  fab.innerHTML = on ? '<i class="fas fa-pen"></i>' : '<i class="fas fa-lock"></i>';
+  fab.title = on ? 'Edit site' : 'Admin login';
+});
+</script>
+
 </body>
 </html>
