@@ -1385,6 +1385,29 @@
         .footer-link::after { background-color: var(--accent-color); }
         .back-to-top { background: var(--gradient); color: #0b1020; }
         .floating-element { background: rgba(139, 123, 255, 0.12); }
+
+        /* ===== Always-visible nav (no logo, no hamburger) ===== */
+        .hamburger { display: none !important; }
+        .nav-container { justify-content: center; padding: 12px 0; }
+        .nav-menu, .nav-menu.active {
+            position: static !important; left: auto !important; top: auto !important;
+            flex-direction: row !important; width: auto !important; max-width: 100%;
+            padding: 0 !important; background: transparent !important; box-shadow: none !important;
+            gap: 4px 22px; justify-content: center; flex-wrap: wrap; transform: none !important;
+        }
+        .nav-item { margin: 0 !important; }
+        @media (max-width: 600px) {
+            .nav-container { padding: 10px 0; }
+            .nav-menu, .nav-menu.active { gap: 2px 14px; }
+            .nav-link { font-size: 0.82rem; padding: 6px 0; }
+            .hero-section { padding-top: 130px; }
+        }
+        /* Hero buttons: stacked & centered on phones */
+        .hero-image { aspect-ratio: 1 / 1; }
+        .btn-whatsapp { margin-left: 0 !important; }
+        @media (max-width: 600px) {
+            .hero-content .btn { display: flex; justify-content: center; align-items: center; gap: 8px; width: 100%; max-width: 320px; margin: 10px auto !important; }
+        }
     </style>
 </head>
 <body>
@@ -1396,7 +1419,6 @@
     <!-- Navigation -->
     <nav class="navbar">
         <div class="container nav-container">
-            <a href="#" class="logo"><i class="fas fa-user-tie"></i>Mohammad Hallak</a>
             <ul class="nav-menu">
                 <li class="nav-item"><a href="#home" class="nav-link">Home</a></li>
                 <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
@@ -1483,7 +1505,7 @@
                         <i class="fab fa-whatsapp"></i> Contact via WhatsApp
                     </a>
                 </div>
-                <img src="images/BOARD.jpeg" alt="About Image" class="about-image"> <!-- PICK -->
+                <img src="images/BOARD.jpeg" alt="About Image" class="about-image" onerror="this.remove()"> <!-- PICK -->
             </div>
         </div>
     </section>
@@ -1640,7 +1662,7 @@
                 subtitle: "Transforming ideas into innovative digital solutions | Based in Lebanon, serving clients worldwide",
                 ctaText: "Contact Me",
                 ctaLink: "#contact",
-                image: "images/BOOK.jpeg"
+                image: "https://www2.0zz0.com/2026/07/01/19/342220686.jpeg"
             },
             stats: [
                 { number: "5+", title: "Years of Experience", icon: "fas fa-award" },
